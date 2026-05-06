@@ -1,0 +1,17 @@
+openai>=1.40.0
+pyautogui>=0.9.54
+Pillow>=10.0.0
+faster-whisper>=1.0.3
+sounddevice>=0.5.0
+numpy>=1.26.0
+webrtcvad>=2.0.10
+pynput>=1.7.6
+openai-whisper>=20231117
+torch-directml>=0.2.0
+ctranslate2>=4.0.0
+chromadb>=0.4.24
+sentence-transformers>=2.6.0
+tqdm>=4.66.0
+pystray>=0.19.5
+psutil>=5.9.0
+GPUtil>=1.4.0

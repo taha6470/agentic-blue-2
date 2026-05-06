@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local config / secrets
+.env
+.env.*
+*.local
+
+# Local runtime folders
+logs/
+screenshots/
+temp/
+
+# Databases / local state
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
